@@ -1,0 +1,1 @@
+Website company profile berbasis codeigniter ini bersifat opensource dan dapat dikembangkan menjadi lebih dinamis dan design lebih baik,design pada web company profile ini menggunakan bootstrap 4 dan codeigniter 3
